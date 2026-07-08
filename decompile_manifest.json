@@ -1,0 +1,1707 @@
+{
+  "generated_at": "2026-03-11T09:14:27",
+  "managed_dir": "Z:\\localhostRust\\RustServer 2.0\\rustserver\\RustDedicated_Data\\Managed",
+  "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full",
+  "assembly_count": 212,
+  "assemblies": [
+    {
+      "assembly": "0Harmony.dll",
+      "status": "ok",
+      "cs_files": 1371,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\0Harmony",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Assembly-CSharp-firstpass.dll",
+      "status": "ok",
+      "cs_files": 2312,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Assembly-CSharp-firstpass",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Assembly-CSharp.dll",
+      "status": "ok",
+      "cs_files": 4467,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Assembly-CSharp",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Autodesk.Fbx.BuildTestAssets.dll",
+      "status": "ok",
+      "cs_files": 3,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Autodesk.Fbx.BuildTestAssets",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Autodesk.Fbx.dll",
+      "status": "ok",
+      "cs_files": 2,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Autodesk.Fbx",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Azure.Core.dll",
+      "status": "ok",
+      "cs_files": 197,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Azure.Core",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Azure.Identity.dll",
+      "status": "ok",
+      "cs_files": 140,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Azure.Identity",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Azure.Storage.Blobs.dll",
+      "status": "ok",
+      "cs_files": 439,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Azure.Storage.Blobs",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Azure.Storage.Common.dll",
+      "status": "ok",
+      "cs_files": 92,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Azure.Storage.Common",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "BoomlagoonJSON.dll",
+      "status": "ok",
+      "cs_files": 7,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\BoomlagoonJSON",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Cinemachine.dll",
+      "status": "ok",
+      "cs_files": 106,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Cinemachine",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Coffee.UIParticle.dll",
+      "status": "ok",
+      "cs_files": 25,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Coffee.UIParticle",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Coffee.UIParticle.R.dll",
+      "status": "ok",
+      "cs_files": 2,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Coffee.UIParticle.R",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "com.olegknyazev.softmask.dll",
+      "status": "ok",
+      "cs_files": 14,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\com.olegknyazev.softmask",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Cronos.dll",
+      "status": "ok",
+      "cs_files": 9,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Cronos",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "CurvedTextMeshPro.dll",
+      "status": "ok",
+      "cs_files": 5,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\CurvedTextMeshPro",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "DelaunayER.dll",
+      "status": "ok",
+      "cs_files": 5,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\DelaunayER",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Discord.Sdk.dll",
+      "status": "ok",
+      "cs_files": 56,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Discord.Sdk",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "DnsClient.dll",
+      "status": "ok",
+      "cs_files": 114,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\DnsClient",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "EasyRoads3Dv3.dll",
+      "status": "ok",
+      "cs_files": 125,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\EasyRoads3Dv3",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "EZhex1991.EZSoftBone.dll",
+      "status": "ok",
+      "cs_files": 10,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\EZhex1991.EZSoftBone",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Facepunch.BurstCloth.dll",
+      "status": "ok",
+      "cs_files": 20,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Facepunch.BurstCloth",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Facepunch.Console.dll",
+      "status": "ok",
+      "cs_files": 12,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Facepunch.Console",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Facepunch.Flexbox.dll",
+      "status": "ok",
+      "cs_files": 23,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Facepunch.Flexbox",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Facepunch.GoogleSheets.dll",
+      "status": "ok",
+      "cs_files": 3,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Facepunch.GoogleSheets",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Facepunch.Input.dll",
+      "status": "ok",
+      "cs_files": 4,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Facepunch.Input",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Facepunch.Network.dll",
+      "status": "ok",
+      "cs_files": 44,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Facepunch.Network",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Facepunch.Nexus.dll",
+      "status": "ok",
+      "cs_files": 76,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Facepunch.Nexus",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Facepunch.Ping.dll",
+      "status": "ok",
+      "cs_files": 11,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Facepunch.Ping",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Facepunch.Raknet.dll",
+      "status": "ok",
+      "cs_files": 7,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Facepunch.Raknet",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Facepunch.Rcon.dll",
+      "status": "ok",
+      "cs_files": 10,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Facepunch.Rcon",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Facepunch.Skeleton.dll",
+      "status": "ok",
+      "cs_files": 10,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Facepunch.Skeleton",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Facepunch.Sqlite.dll",
+      "status": "ok",
+      "cs_files": 5,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Facepunch.Sqlite",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Facepunch.SteamNetworking.dll",
+      "status": "ok",
+      "cs_files": 3,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Facepunch.SteamNetworking",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Facepunch.Steamworks.Win64.dll",
+      "status": "ok",
+      "cs_files": 542,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Facepunch.Steamworks.Win64",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Facepunch.System.dll",
+      "status": "ok",
+      "cs_files": 56,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Facepunch.System",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Facepunch.Unity.dll",
+      "status": "ok",
+      "cs_files": 69,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Facepunch.Unity",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Facepunch.UnityEngine.dll",
+      "status": "ok",
+      "cs_files": 52,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Facepunch.UnityEngine",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Facepunch.UnwrapBaker.Settings.dll",
+      "status": "ok",
+      "cs_files": 3,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Facepunch.UnwrapBaker.Settings",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Fleck.dll",
+      "status": "ok",
+      "cs_files": 27,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Fleck",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "GBG.PlayableGraphMonitor.Tests.dll",
+      "status": "ok",
+      "cs_files": 8,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\GBG.PlayableGraphMonitor.Tests",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "I18N.CJK.dll",
+      "status": "ok",
+      "cs_files": 37,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\I18N.CJK",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "I18N.dll",
+      "status": "ok",
+      "cs_files": 8,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\I18N",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "I18N.MidEast.dll",
+      "status": "ok",
+      "cs_files": 16,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\I18N.MidEast",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "I18N.Other.dll",
+      "status": "ok",
+      "cs_files": 39,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\I18N.Other",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "I18N.Rare.dll",
+      "status": "ok",
+      "cs_files": 76,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\I18N.Rare",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "I18N.West.dll",
+      "status": "ok",
+      "cs_files": 32,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\I18N.West",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Ionic.Zip.Reduced.dll",
+      "status": "ok",
+      "cs_files": 96,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Ionic.Zip.Reduced",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "LeTai.TrueShadow.dll",
+      "status": "ok",
+      "cs_files": 54,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\LeTai.TrueShadow",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "LZ4.dll",
+      "status": "ok",
+      "cs_files": 11,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\LZ4",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "LZ4pn.dll",
+      "status": "ok",
+      "cs_files": 2,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\LZ4pn",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Melanchall.DryWetMidi.dll",
+      "status": "ok",
+      "cs_files": 513,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Melanchall.DryWetMidi",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Microsoft.Bcl.AsyncInterfaces.dll",
+      "status": "ok",
+      "cs_files": 12,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Microsoft.Bcl.AsyncInterfaces",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Microsoft.Identity.Client.dll",
+      "status": "ok",
+      "cs_files": 716,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Microsoft.Identity.Client",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Microsoft.Identity.Client.Extensions.Msal.dll",
+      "status": "ok",
+      "cs_files": 34,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Microsoft.Identity.Client.Extensions.Msal",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Microsoft.IdentityModel.Abstractions.dll",
+      "status": "ok",
+      "cs_files": 9,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Microsoft.IdentityModel.Abstractions",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Microsoft.Win32.Registry.dll",
+      "status": "ok",
+      "cs_files": 3,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Microsoft.Win32.Registry",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "MidiJack.dll",
+      "status": "ok",
+      "cs_files": 6,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\MidiJack",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Mono.Cecil.dll",
+      "status": "ok",
+      "cs_files": 307,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Mono.Cecil",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Mono.Cecil.Mdb.dll",
+      "status": "ok",
+      "cs_files": 32,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Mono.Cecil.Mdb",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Mono.Cecil.Pdb.dll",
+      "status": "ok",
+      "cs_files": 231,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Mono.Cecil.Pdb",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Mono.Cecil.Rocks.dll",
+      "status": "ok",
+      "cs_files": 12,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Mono.Cecil.Rocks",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Mono.Data.Tds.dll",
+      "status": "ok",
+      "cs_files": 47,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Mono.Data.Tds",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Mono.Security.dll",
+      "status": "ok",
+      "cs_files": 112,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Mono.Security",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "MP3Sharp.dll",
+      "status": "ok",
+      "cs_files": 45,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\MP3Sharp",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "mscorlib.dll",
+      "status": "ok",
+      "cs_files": 2312,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\mscorlib",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "netstandard.dll",
+      "status": "ok",
+      "cs_files": 1,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\netstandard",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "NewAssembly.dll",
+      "status": "ok",
+      "cs_files": 4,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\NewAssembly",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Newtonsoft.Json.dll",
+      "status": "ok",
+      "cs_files": 228,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Newtonsoft.Json",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "RTLTMPro.dll",
+      "status": "ok",
+      "cs_files": 21,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\RTLTMPro",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Rust.Clans.dll",
+      "status": "ok",
+      "cs_files": 22,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Rust.Clans",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Rust.Clans.Local.dll",
+      "status": "ok",
+      "cs_files": 7,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Rust.Clans.Local",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Rust.Data.dll",
+      "status": "ok",
+      "cs_files": 408,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Rust.Data",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Rust.Demo.dll",
+      "status": "ok",
+      "cs_files": 8,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Rust.Demo",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Rust.FileSystem.dll",
+      "status": "ok",
+      "cs_files": 7,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Rust.FileSystem",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Rust.Friends.dll",
+      "status": "ok",
+      "cs_files": 3,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Rust.Friends",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Rust.Global.dll",
+      "status": "ok",
+      "cs_files": 76,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Rust.Global",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Rust.Harmony.dll",
+      "status": "ok",
+      "cs_files": 7,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Rust.Harmony",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Rust.Localization.dll",
+      "status": "ok",
+      "cs_files": 5,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Rust.Localization",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Rust.Platform.Common.dll",
+      "status": "ok",
+      "cs_files": 21,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Rust.Platform.Common",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Rust.Platform.dll",
+      "status": "ok",
+      "cs_files": 8,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Rust.Platform",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Rust.Platform.Steam.dll",
+      "status": "ok",
+      "cs_files": 15,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Rust.Platform.Steam",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Rust.RenderPipeline.dll",
+      "status": "ok",
+      "cs_files": 54,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Rust.RenderPipeline",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Rust.RenderPipeline.Tests.dll",
+      "status": "ok",
+      "cs_files": 5,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Rust.RenderPipeline.Tests",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Rust.UI.dll",
+      "status": "ok",
+      "cs_files": 57,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Rust.UI",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Rust.Workshop.dll",
+      "status": "ok",
+      "cs_files": 35,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Rust.Workshop",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Rust.World.dll",
+      "status": "ok",
+      "cs_files": 6,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Rust.World",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "SingularityGroup.HotReload.Runtime.Public.dll",
+      "status": "ok",
+      "cs_files": 8,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\SingularityGroup.HotReload.Runtime.Public",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "System.Buffers.dll",
+      "status": "ok",
+      "cs_files": 1,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\System.Buffers",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "System.ClientModel.dll",
+      "status": "ok",
+      "cs_files": 14,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\System.ClientModel",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "System.ComponentModel.Composition.dll",
+      "status": "ok",
+      "cs_files": 151,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\System.ComponentModel.Composition",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "System.Configuration.dll",
+      "status": "ok",
+      "cs_files": 139,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\System.Configuration",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "System.Core.dll",
+      "status": "ok",
+      "cs_files": 579,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\System.Core",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "System.Data.DataSetExtensions.dll",
+      "status": "ok",
+      "cs_files": 14,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\System.Data.DataSetExtensions",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "System.Data.dll",
+      "status": "ok",
+      "cs_files": 686,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\System.Data",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "System.Data.SQLite.dll",
+      "status": "ok",
+      "cs_files": 105,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\System.Data.SQLite",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "System.Diagnostics.DiagnosticSource.dll",
+      "status": "ok",
+      "cs_files": 99,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\System.Diagnostics.DiagnosticSource",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "System.dll",
+      "status": "ok",
+      "cs_files": 1626,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\System",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "System.Drawing.dll",
+      "status": "ok",
+      "cs_files": 253,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\System.Drawing",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "System.EnterpriseServices.dll",
+      "status": "ok",
+      "cs_files": 120,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\System.EnterpriseServices",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "System.IO.Compression.dll",
+      "status": "ok",
+      "cs_files": 51,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\System.IO.Compression",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "System.IO.Compression.FileSystem.dll",
+      "status": "ok",
+      "cs_files": 6,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\System.IO.Compression.FileSystem",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "System.IO.FileSystem.AccessControl.dll",
+      "status": "ok",
+      "cs_files": 2,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\System.IO.FileSystem.AccessControl",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "System.IO.Hashing.dll",
+      "status": "ok",
+      "cs_files": 22,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\System.IO.Hashing",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "System.Memory.Data.dll",
+      "status": "ok",
+      "cs_files": 3,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\System.Memory.Data",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "System.Memory.dll",
+      "status": "ok",
+      "cs_files": 1,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\System.Memory",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "System.Net.Http.dll",
+      "status": "ok",
+      "cs_files": 65,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\System.Net.Http",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "System.Numerics.dll",
+      "status": "ok",
+      "cs_files": 21,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\System.Numerics",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "System.Numerics.Vectors.dll",
+      "status": "ok",
+      "cs_files": 2,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\System.Numerics.Vectors",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "System.Runtime.CompilerServices.Unsafe.dll",
+      "status": "ok",
+      "cs_files": 3,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\System.Runtime.CompilerServices.Unsafe",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "System.Runtime.dll",
+      "status": "ok",
+      "cs_files": 1,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\System.Runtime",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "System.Runtime.Serialization.dll",
+      "status": "ok",
+      "cs_files": 299,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\System.Runtime.Serialization",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "System.Security.AccessControl.dll",
+      "status": "ok",
+      "cs_files": 1,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\System.Security.AccessControl",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "System.Security.Cryptography.ProtectedData.dll",
+      "status": "ok",
+      "cs_files": 1,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\System.Security.Cryptography.ProtectedData",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "System.Security.dll",
+      "status": "ok",
+      "cs_files": 236,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\System.Security",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "System.Security.Principal.Windows.dll",
+      "status": "ok",
+      "cs_files": 1,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\System.Security.Principal.Windows",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "System.ServiceModel.Internals.dll",
+      "status": "ok",
+      "cs_files": 82,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\System.ServiceModel.Internals",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "System.Text.Encodings.Web.dll",
+      "status": "ok",
+      "cs_files": 19,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\System.Text.Encodings.Web",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "System.Text.Json.dll",
+      "status": "ok",
+      "cs_files": 251,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\System.Text.Json",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "System.Threading.Channels.dll",
+      "status": "ok",
+      "cs_files": 25,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\System.Threading.Channels",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "System.Threading.Tasks.Extensions.dll",
+      "status": "ok",
+      "cs_files": 1,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\System.Threading.Tasks.Extensions",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "System.Transactions.dll",
+      "status": "ok",
+      "cs_files": 49,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\System.Transactions",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "System.Xml.dll",
+      "status": "ok",
+      "cs_files": 1080,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\System.Xml",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "System.Xml.Linq.dll",
+      "status": "ok",
+      "cs_files": 54,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\System.Xml.Linq",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "TimeZoneConverter.dll",
+      "status": "ok",
+      "cs_files": 16,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\TimeZoneConverter",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UIEffect.dll",
+      "status": "ok",
+      "cs_files": 25,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UIEffect",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Unity.AI.Navigation.dll",
+      "status": "ok",
+      "cs_files": 8,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Unity.AI.Navigation",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Unity.Burst.dll",
+      "status": "ok",
+      "cs_files": 38,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Unity.Burst",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Unity.Burst.Unsafe.dll",
+      "status": "ok",
+      "cs_files": 3,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Unity.Burst.Unsafe",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Unity.Collections.dll",
+      "status": "ok",
+      "cs_files": 197,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Unity.Collections",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Unity.Collections.LowLevel.ILSupport.dll",
+      "status": "ok",
+      "cs_files": 3,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Unity.Collections.LowLevel.ILSupport",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Unity.Formats.Fbx.Runtime.dll",
+      "status": "ok",
+      "cs_files": 5,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Unity.Formats.Fbx.Runtime",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Unity.Mathematics.dll",
+      "status": "ok",
+      "cs_files": 77,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Unity.Mathematics",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Unity.MemoryProfiler.dll",
+      "status": "ok",
+      "cs_files": 5,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Unity.MemoryProfiler",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Unity.Recorder.Base.dll",
+      "status": "ok",
+      "cs_files": 3,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Unity.Recorder.Base",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Unity.Recorder.dll",
+      "status": "ok",
+      "cs_files": 4,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Unity.Recorder",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Unity.RenderPipelines.Core.Runtime.dll",
+      "status": "ok",
+      "cs_files": 312,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Unity.RenderPipelines.Core.Runtime",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Unity.RenderPipelines.Core.ShaderLibrary.dll",
+      "status": "ok",
+      "cs_files": 3,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Unity.RenderPipelines.Core.ShaderLibrary",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Unity.TerrainTools.dll",
+      "status": "ok",
+      "cs_files": 3,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Unity.TerrainTools",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Unity.TextMeshPro.dll",
+      "status": "ok",
+      "cs_files": 98,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Unity.TextMeshPro",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Unity.Timeline.dll",
+      "status": "ok",
+      "cs_files": 85,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Unity.Timeline",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.AccessibilityModule.dll",
+      "status": "ok",
+      "cs_files": 2,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.AccessibilityModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.AIModule.dll",
+      "status": "ok",
+      "cs_files": 32,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.AIModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.AndroidJNIModule.dll",
+      "status": "ok",
+      "cs_files": 30,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.AndroidJNIModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.AnimationModule.dll",
+      "status": "ok",
+      "cs_files": 104,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.AnimationModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.ARModule.dll",
+      "status": "ok",
+      "cs_files": 4,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.ARModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.AssetBundleModule.dll",
+      "status": "ok",
+      "cs_files": 10,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.AssetBundleModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.AudioModule.dll",
+      "status": "ok",
+      "cs_files": 46,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.AudioModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.ClothModule.dll",
+      "status": "ok",
+      "cs_files": 4,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.ClothModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.ClusterInputModule.dll",
+      "status": "ok",
+      "cs_files": 3,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.ClusterInputModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.ClusterRendererModule.dll",
+      "status": "ok",
+      "cs_files": 3,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.ClusterRendererModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.ContentLoadModule.dll",
+      "status": "ok",
+      "cs_files": 9,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.ContentLoadModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.CoreModule.dll",
+      "status": "ok",
+      "cs_files": 915,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.CoreModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.CrashReportingModule.dll",
+      "status": "ok",
+      "cs_files": 2,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.CrashReportingModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.DirectorModule.dll",
+      "status": "ok",
+      "cs_files": 2,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.DirectorModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.dll",
+      "status": "ok",
+      "cs_files": 21,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.DSPGraphModule.dll",
+      "status": "ok",
+      "cs_files": 10,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.DSPGraphModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.GameCenterModule.dll",
+      "status": "ok",
+      "cs_files": 21,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.GameCenterModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.GIModule.dll",
+      "status": "ok",
+      "cs_files": 1,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.GIModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.GridModule.dll",
+      "status": "ok",
+      "cs_files": 3,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.GridModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.HotReloadModule.dll",
+      "status": "ok",
+      "cs_files": 1,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.HotReloadModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.ImageConversionModule.dll",
+      "status": "ok",
+      "cs_files": 2,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.ImageConversionModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.IMGUIModule.dll",
+      "status": "ok",
+      "cs_files": 45,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.IMGUIModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.InputLegacyModule.dll",
+      "status": "ok",
+      "cs_files": 19,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.InputLegacyModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.InputModule.dll",
+      "status": "ok",
+      "cs_files": 7,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.InputModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.JSONSerializeModule.dll",
+      "status": "ok",
+      "cs_files": 2,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.JSONSerializeModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.LocalizationModule.dll",
+      "status": "ok",
+      "cs_files": 2,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.LocalizationModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.NVIDIAModule.dll",
+      "status": "ok",
+      "cs_files": 19,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.NVIDIAModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.ParticleSystemModule.dll",
+      "status": "ok",
+      "cs_files": 67,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.ParticleSystemModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.PerformanceReportingModule.dll",
+      "status": "ok",
+      "cs_files": 2,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.PerformanceReportingModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.Physics2DModule.dll",
+      "status": "ok",
+      "cs_files": 59,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.Physics2DModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.PhysicsModule.dll",
+      "status": "ok",
+      "cs_files": 71,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.PhysicsModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.ProfilerModule.dll",
+      "status": "ok",
+      "cs_files": 1,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.ProfilerModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.PropertiesModule.dll",
+      "status": "ok",
+      "cs_files": 114,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.PropertiesModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll",
+      "status": "ok",
+      "cs_files": 1,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.ScreenCaptureModule.dll",
+      "status": "ok",
+      "cs_files": 2,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.ScreenCaptureModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.SharedInternalsModule.dll",
+      "status": "ok",
+      "cs_files": 46,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.SharedInternalsModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.SpriteMaskModule.dll",
+      "status": "ok",
+      "cs_files": 3,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.SpriteMaskModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.SpriteShapeModule.dll",
+      "status": "ok",
+      "cs_files": 9,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.SpriteShapeModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.StreamingModule.dll",
+      "status": "ok",
+      "cs_files": 2,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.StreamingModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.SubstanceModule.dll",
+      "status": "ok",
+      "cs_files": 9,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.SubstanceModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.SubsystemsModule.dll",
+      "status": "ok",
+      "cs_files": 21,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.SubsystemsModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.TerrainModule.dll",
+      "status": "ok",
+      "cs_files": 28,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.TerrainModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.TerrainPhysicsModule.dll",
+      "status": "ok",
+      "cs_files": 2,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.TerrainPhysicsModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.TextCoreFontEngineModule.dll",
+      "status": "ok",
+      "cs_files": 44,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.TextCoreFontEngineModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.TextCoreTextEngineModule.dll",
+      "status": "ok",
+      "cs_files": 71,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.TextCoreTextEngineModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.TextRenderingModule.dll",
+      "status": "ok",
+      "cs_files": 16,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.TextRenderingModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.TilemapModule.dll",
+      "status": "ok",
+      "cs_files": 15,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.TilemapModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.TLSModule.dll",
+      "status": "ok",
+      "cs_files": 3,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.TLSModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.UI.dll",
+      "status": "ok",
+      "cs_files": 116,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.UI",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.UIElementsModule.dll",
+      "status": "ok",
+      "cs_files": 768,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.UIElementsModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.UIModule.dll",
+      "status": "ok",
+      "cs_files": 10,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.UIModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.UmbraModule.dll",
+      "status": "ok",
+      "cs_files": 1,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.UmbraModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.UnityAnalyticsCommonModule.dll",
+      "status": "ok",
+      "cs_files": 3,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.UnityAnalyticsCommonModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.UnityAnalyticsModule.dll",
+      "status": "ok",
+      "cs_files": 12,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.UnityAnalyticsModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.UnityConnectModule.dll",
+      "status": "ok",
+      "cs_files": 3,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.UnityConnectModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.UnityCurlModule.dll",
+      "status": "ok",
+      "cs_files": 4,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.UnityCurlModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.UnityTestProtocolModule.dll",
+      "status": "ok",
+      "cs_files": 1,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.UnityTestProtocolModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.UnityWebRequestAssetBundleModule.dll",
+      "status": "ok",
+      "cs_files": 3,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.UnityWebRequestAssetBundleModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.UnityWebRequestAudioModule.dll",
+      "status": "ok",
+      "cs_files": 4,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.UnityWebRequestAudioModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.UnityWebRequestModule.dll",
+      "status": "ok",
+      "cs_files": 17,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.UnityWebRequestModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.UnityWebRequestTextureModule.dll",
+      "status": "ok",
+      "cs_files": 3,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.UnityWebRequestTextureModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.UnityWebRequestWWWModule.dll",
+      "status": "ok",
+      "cs_files": 4,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.UnityWebRequestWWWModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.VehiclesModule.dll",
+      "status": "ok",
+      "cs_files": 3,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.VehiclesModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.VFXModule.dll",
+      "status": "ok",
+      "cs_files": 31,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.VFXModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.VideoModule.dll",
+      "status": "ok",
+      "cs_files": 18,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.VideoModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.VirtualTexturingModule.dll",
+      "status": "ok",
+      "cs_files": 9,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.VirtualTexturingModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.VRModule.dll",
+      "status": "ok",
+      "cs_files": 10,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.VRModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.WindModule.dll",
+      "status": "ok",
+      "cs_files": 3,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.WindModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "UnityEngine.XRModule.dll",
+      "status": "ok",
+      "cs_files": 40,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\UnityEngine.XRModule",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "Wardddev.FlexibleColorPicker.dll",
+      "status": "ok",
+      "cs_files": 5,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\Wardddev.FlexibleColorPicker",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    },
+    {
+      "assembly": "ZString.dll",
+      "status": "ok",
+      "cs_files": 34,
+      "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full\\ZString",
+      "stdout_tail": "",
+      "stderr_tail": ""
+    }
+  ],
+  "completed_at": "2026-03-11T09:19:28",
+  "elapsed_seconds": 300.42,
+  "success_count": 212
+}

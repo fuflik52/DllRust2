@@ -1,0 +1,224 @@
+using System;
+using System.IO;
+using Facepunch;
+using SilentOrbit.ProtocolBuffers;
+
+namespace ProtoBuf;
+
+public class ThreatDetectedAIEventData : IDisposable, Pool.IPooled, IProto<ThreatDetectedAIEventData>, IProto
+{
+	public bool ShouldPool = true;
+
+	private bool _disposed;
+
+	[NonSerialized]
+	public float range;
+
+	public static void ResetToPool(ThreatDetectedAIEventData instance)
+	{
+		if (instance.ShouldPool)
+		{
+			instance.range = 0f;
+			Pool.Free(ref instance);
+		}
+	}
+
+	public void ResetToPool()
+	{
+		ResetToPool(this);
+	}
+
+	public virtual void Dispose()
+	{
+		if (!ShouldPool)
+		{
+			throw new Exception("Trying to dispose ThreatDetectedAIEventData with ShouldPool set to false!");
+		}
+		if (!_disposed)
+		{
+			ResetToPool();
+			_disposed = true;
+		}
+	}
+
+	public virtual void EnterPool()
+	{
+		_disposed = true;
+	}
+
+	public virtual void LeavePool()
+	{
+		_disposed = false;
+	}
+
+	public void CopyTo(ThreatDetectedAIEventData instance)
+	{
+		instance.range = range;
+	}
+
+	public ThreatDetectedAIEventData Copy()
+	{
+		ThreatDetectedAIEventData threatDetectedAIEventData = Pool.Get<ThreatDetectedAIEventData>();
+		CopyTo(threatDetectedAIEventData);
+		return threatDetectedAIEventData;
+	}
+
+	public static ThreatDetectedAIEventData Deserialize(BufferStream stream)
+	{
+		ThreatDetectedAIEventData threatDetectedAIEventData = Pool.Get<ThreatDetectedAIEventData>();
+		Deserialize(stream, threatDetectedAIEventData, isDelta: false);
+		return threatDetectedAIEventData;
+	}
+
+	public static ThreatDetectedAIEventData DeserializeLengthDelimited(BufferStream stream)
+	{
+		ThreatDetectedAIEventData threatDetectedAIEventData = Pool.Get<ThreatDetectedAIEventData>();
+		DeserializeLengthDelimited(stream, threatDetectedAIEventData, isDelta: false);
+		return threatDetectedAIEventData;
+	}
+
+	public static ThreatDetectedAIEventData DeserializeLength(BufferStream stream, int length)
+	{
+		ThreatDetectedAIEventData threatDetectedAIEventData = Pool.Get<ThreatDetectedAIEventData>();
+		DeserializeLength(stream, length, threatDetectedAIEventData, isDelta: false);
+		return threatDetectedAIEventData;
+	}
+
+	public static ThreatDetectedAIEventData Deserialize(byte[] buffer)
+	{
+		ThreatDetectedAIEventData threatDetectedAIEventData = Pool.Get<ThreatDetectedAIEventData>();
+		using BufferStream stream = Pool.Get<BufferStream>().Initialize(buffer);
+		Deserialize(stream, threatDetectedAIEventData, isDelta: false);
+		return threatDetectedAIEventData;
+	}
+
+	public void FromProto(BufferStream stream, bool isDelta = false)
+	{
+		Deserialize(stream, this, isDelta);
+	}
+
+	public virtual void WriteToStream(BufferStream stream)
+	{
+		Serialize(stream, this);
+	}
+
+	public virtual void WriteToStreamDelta(BufferStream stream, ThreatDetectedAIEventData previous)
+	{
+		if (previous == null)
+		{
+			Serialize(stream, this);
+		}
+		else
+		{
+			SerializeDelta(stream, this, previous);
+		}
+	}
+
+	public virtual void ReadFromStream(BufferStream stream, bool isDelta = false)
+	{
+		Deserialize(stream, this, isDelta);
+	}
+
+	public virtual void ReadFromStream(BufferStream stream, int size, bool isDelta = false)
+	{
+		DeserializeLength(stream, size, this, isDelta);
+	}
+
+	public static ThreatDetectedAIEventData Deserialize(BufferStream stream, ThreatDetectedAIEventData instance, bool isDelta)
+	{
+		while (true)
+		{
+			int num = stream.ReadByte();
+			switch (num)
+			{
+			case 13:
+				instance.range = ProtocolParser.ReadSingle(stream);
+				continue;
+			case -1:
+			case 0:
+				return instance;
+			}
+			Key key = ProtocolParser.ReadKey((byte)num, stream);
+			_ = key.Field;
+			ProtocolParser.SkipKey(stream, key);
+		}
+	}
+
+	public static ThreatDetectedAIEventData DeserializeLengthDelimited(BufferStream stream, ThreatDetectedAIEventData instance, bool isDelta)
+	{
+		long num = ProtocolParser.ReadUInt32(stream);
+		num += stream.Position;
+		while (stream.Position < num)
+		{
+			int num2 = stream.ReadByte();
+			switch (num2)
+			{
+			case -1:
+				throw new EndOfStreamException();
+			case 13:
+				instance.range = ProtocolParser.ReadSingle(stream);
+				continue;
+			}
+			Key key = ProtocolParser.ReadKey((byte)num2, stream);
+			_ = key.Field;
+			ProtocolParser.SkipKey(stream, key);
+		}
+		if (stream.Position != num)
+		{
+			throw new ProtocolBufferException("Read past max limit");
+		}
+		return instance;
+	}
+
+	public static ThreatDetectedAIEventData DeserializeLength(BufferStream stream, int length, ThreatDetectedAIEventData instance, bool isDelta)
+	{
+		long num = stream.Position + length;
+		while (stream.Position < num)
+		{
+			int num2 = stream.ReadByte();
+			switch (num2)
+			{
+			case -1:
+				throw new EndOfStreamException();
+			case 13:
+				instance.range = ProtocolParser.ReadSingle(stream);
+				continue;
+			}
+			Key key = ProtocolParser.ReadKey((byte)num2, stream);
+			_ = key.Field;
+			ProtocolParser.SkipKey(stream, key);
+		}
+		if (stream.Position != num)
+		{
+			throw new ProtocolBufferException("Read past max limit");
+		}
+		return instance;
+	}
+
+	public static void SerializeDelta(BufferStream stream, ThreatDetectedAIEventData instance, ThreatDetectedAIEventData previous)
+	{
+		if (instance.range != previous.range)
+		{
+			stream.WriteByte(13);
+			ProtocolParser.WriteSingle(stream, instance.range);
+		}
+	}
+
+	public static void Serialize(BufferStream stream, ThreatDetectedAIEventData instance)
+	{
+		if (instance.range != 0f)
+		{
+			stream.WriteByte(13);
+			ProtocolParser.WriteSingle(stream, instance.range);
+		}
+	}
+
+	public void ToProto(BufferStream stream)
+	{
+		Serialize(stream, this);
+	}
+
+	public void InspectUids(UidInspector<ulong> action)
+	{
+	}
+}

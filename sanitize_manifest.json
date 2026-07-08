@@ -1,0 +1,10 @@
+{
+  "generated_at": "2026-03-11T09:19:50",
+  "input_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Full",
+  "output_dir": "Z:\\RustMapViewer-git-clean\\Decompiled_Server_Clean",
+  "processed_cs_files": 26209,
+  "replaced_obfuscated_tokens": 333,
+  "copied_non_cs_files": 263,
+  "elapsed_seconds": 16.07,
+  "note": "Aliases are normalized placeholders, not recovered original names."
+}
